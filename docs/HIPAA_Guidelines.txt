@@ -1,0 +1,119 @@
+HIPAA GUIDELINES — PATIENT PRIVACY & DATA PROTECTION
+City General Hospital — Compliance & Legal Affairs
+Document Version: 1.5 | Last Reviewed: January 2026
+
+This document outlines patient rights and hospital obligations under the Health Insurance Portability and Accountability Act (HIPAA) and applicable Indian health data privacy regulations.
+
+1. WHAT IS HIPAA?
+━━━━━━━━━━━━━━━━━━━━━━
+HIPAA is a US federal law (also adopted as international standard practice) that establishes national standards to protect sensitive patient health information (PHI — Protected Health Information) from being disclosed without the patient's knowledge or consent.
+
+At City General Hospital, we apply HIPAA-equivalent privacy standards to all patient data, in addition to complying with India's Digital Personal Data Protection Act (DPDP Act, 2023).
+
+2. WHAT IS PROTECTED HEALTH INFORMATION (PHI)?
+━━━━━━━━━━━━━━━━━━━━━━
+PHI includes any information that can identify a patient and relates to their health condition, treatment, or payment for healthcare. This includes:
+- Name, address, date of birth, phone number, email
+- Medical record numbers, account numbers
+- Diagnosis, treatment records, lab results, prescriptions
+- Insurance information and billing records
+- Photos, biometric identifiers, and digital health records
+- Dates of admission, discharge, or specific procedures
+
+3. YOUR RIGHTS AS A PATIENT
+━━━━━━━━━━━━━━━━━━━━━━
+Under HIPAA and applicable Indian law, patients have the following rights:
+
+Right to Access:
+- You have the right to view and obtain copies of your medical records within 30 days of request.
+- Requests can be made in writing to the Medical Records Department.
+- A nominal processing fee may apply for copies.
+
+Right to Amend:
+- You may request corrections to your health records if you believe information is inaccurate or incomplete.
+- Submit a written amendment request to the Medical Records Department with supporting documentation.
+- The hospital must respond within 60 days.
+
+Right to Accounting of Disclosures:
+- You can request a record of when and to whom your PHI was disclosed (other than for treatment, payment, or operations) for up to 6 years.
+
+Right to Restrict Disclosures:
+- You may request that we limit how we use or share your PHI for treatment, payment, or healthcare operations.
+- The hospital is not required to agree to all restrictions, but must agree to not share PHI with your insurer for services you pay out-of-pocket in full.
+
+Right to Confidential Communication:
+- You may request to receive communications about your health through a specific method or location (e.g., send records only to a specific email or address).
+
+Right to Complain:
+- If you believe your privacy rights have been violated, you may file a complaint without fear of retaliation:
+  - Hospital Privacy Officer: privacy@city-general-hospital.com
+  - U.S. Dept of Health & Human Services: www.hhs.gov/hipaa (if applicable)
+  - IRDAI / MeitY for Indian regulatory complaints
+
+4. HOW THE HOSPITAL USES AND DISCLOSES PHI
+━━━━━━━━━━━━━━━━━━━━━━
+Permitted Uses (without patient authorization):
+- Treatment: Sharing information with your care team (doctors, nurses, specialists, pharmacists).
+- Payment: Sharing with insurance companies to process claims.
+- Healthcare Operations: Quality assessment, staff training, audits, compliance reviews.
+- Legal Requirements: Court orders, public health reporting (communicable diseases), law enforcement.
+- Emergency Situations: Sharing with emergency responders when necessary to protect life.
+
+Uses Requiring Written Authorization:
+- Marketing and fundraising communications
+- Sale of PHI to third parties
+- Research not covered by a waiver of authorization
+- Sharing with employers or family members beyond standard next-of-kin disclosure
+- Psychotherapy notes (higher protection standard)
+
+5. DATA SECURITY MEASURES
+━━━━━━━━━━━━━━━━━━━━━━
+The hospital implements the following HIPAA Security Rule safeguards:
+
+Administrative Safeguards:
+- All staff complete mandatory HIPAA training annually.
+- Role-based access control: Staff access only the PHI necessary for their job.
+- Regular risk assessments and security audits.
+
+Physical Safeguards:
+- Physical access controls for server rooms and medical record storage.
+- Workstation use policies and screen lock requirements.
+- Secure disposal of paper records (shredding) and digital media (secure wipe).
+
+Technical Safeguards:
+- All PHI transmitted electronically is encrypted (TLS 1.2+, AES-256).
+- Audit logs track all PHI access and modifications.
+- Multi-factor authentication (MFA) for staff accessing the hospital information system.
+- Automatic session timeouts on all clinical workstations.
+
+6. BREACH NOTIFICATION POLICY
+━━━━━━━━━━━━━━━━━━━━━━
+In the event of a data breach involving unsecured PHI:
+- Patients will be notified within 60 days of discovery.
+- If the breach affects more than 500 individuals, the hospital reports to the relevant authority.
+- Notification includes: description of the breach, types of information involved, steps to protect yourself, and contact information for questions.
+
+7. SPECIAL CATEGORIES OF PROTECTED INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━
+The following information has additional protections beyond standard PHI:
+- HIV/AIDS status and test results
+- Mental health and psychiatric records
+- Substance use disorder treatment records
+- Genetic information and testing results
+- Reproductive health information
+- Information related to minors (under 18)
+
+These records require explicit patient authorization before disclosure, even for treatment purposes in certain contexts.
+
+8. CONTACT FOR PRIVACY CONCERNS
+━━━━━━━━━━━━━━━━━━━━━━
+Privacy Officer: Dr. (Name), Chief Compliance Officer
+Email: privacy@city-general-hospital.com
+Phone: +91-20-XXXX-2222
+Location: Administration Block, 3rd Floor, Room 305
+
+To request medical records:
+Medical Records Department: records@city-general-hospital.com | +91-20-XXXX-3333
+Processing time: 5–10 business days
+
+This document is for informational purposes. It does not constitute legal advice. For complete legal information, consult the hospital's legal team or a qualified attorney.

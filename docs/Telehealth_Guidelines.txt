@@ -1,0 +1,119 @@
+TELEHEALTH GUIDELINES
+City General Hospital — Digital Health & Virtual Care Services
+Document Version: 1.3 | Last Reviewed: March 2026
+
+This document provides guidelines for patients and healthcare providers using telehealth (virtual consultation) services at City General Hospital.
+
+1. WHAT IS TELEHEALTH?
+━━━━━━━━━━━━━━━━━━━━━━
+Telehealth (also called telemedicine or virtual care) is the delivery of healthcare services using digital communication tools — video calls, phone consultations, and secure messaging — allowing patients to consult with physicians from home.
+
+2. AVAILABLE TELEHEALTH SERVICES
+━━━━━━━━━━━━━━━━━━━━━━
+The following consultation types are available via telehealth:
+- General Medicine: Routine check-ups, cold/flu, fever, minor infections, prescription renewals.
+- Psychiatry & Mental Health: Therapy sessions, medication management, anxiety/depression follow-ups.
+- Dermatology: Skin conditions, rash assessment, acne management (photo-based review).
+- Nutrition & Dietetics: Diet planning, weight management, diabetes nutrition counseling.
+- Chronic Disease Follow-up: Diabetes, hypertension, thyroid management, asthma reviews.
+- Pediatric Consultations: Routine child health queries, vaccination schedules, minor illnesses.
+
+Services NOT available via telehealth (in-person required):
+- Physical examinations requiring hands-on assessment
+- Surgical consultations and post-operative wound checks
+- Emergency conditions (go to the Emergency Department immediately)
+- Diagnostic procedures (blood tests, imaging, ECG)
+- First-time specialist consultations for complex conditions
+
+3. HOW TO ACCESS TELEHEALTH
+━━━━━━━━━━━━━━━━━━━━━━
+Step 1 — Book a Virtual Appointment:
+- Patient Portal: www.city-general-hospital.com/portal → "Virtual Consultation"
+- MedAssist App: "Book Appointment" → select "Video/Phone Consultation"
+- Phone: Call +91-20-XXXX-5555 (Mon–Sat, 8:00 AM – 6:00 PM)
+
+Step 2 — Confirm Technical Requirements:
+- Device: Smartphone, tablet, or computer with camera and microphone.
+- Internet: Stable broadband or 4G connection (minimum 2 Mbps).
+- Platform: The hospital uses its secure Patient Portal video system or the MedAssist App.
+- No additional software download required — consultation runs in the browser or app.
+
+Step 3 — Prepare for Your Consultation:
+- Find a quiet, private location with good lighting.
+- Have your medications, previous reports, and health records ready.
+- Join the virtual waiting room 5 minutes before your scheduled time.
+- A nurse may conduct a brief pre-consultation triage before connecting you to the physician.
+
+Step 4 — Consultation:
+- The physician will review your concern, ask questions, and review any documents you share.
+- You can share photos of symptoms (e.g., skin conditions, rashes, wound photos) via secure upload in the app or portal.
+- Duration: 15–20 minutes for follow-ups; 25–30 minutes for new concerns.
+
+Step 5 — After the Consultation:
+- A consultation summary and prescription (if issued) will be available on your Portal within 2 hours.
+- E-prescriptions are sent directly to your preferred pharmacy.
+- If home delivery of medications is needed, place the order via the pharmacy portal.
+- A follow-up appointment (in-person or virtual) will be recommended if required.
+
+4. PRIVACY AND SECURITY OF TELEHEALTH
+━━━━━━━━━━━━━━━━━━━━━━
+- All telehealth sessions are conducted over an end-to-end encrypted, HIPAA-compliant platform.
+- Sessions are NOT recorded without explicit patient consent.
+- Do not conduct telehealth sessions from public places (cafes, open offices) to protect your privacy.
+- Ensure no unauthorized persons are present during the consultation unless they are a caregiver you have invited.
+- The physician will verify your identity at the start of each session using your date of birth and patient ID.
+- All clinical notes and prescriptions generated from telehealth are stored securely in your health record under the same HIPAA protections as in-person visits.
+
+5. PRESCRIPTIONS AND REFERRALS VIA TELEHEALTH
+━━━━━━━━━━━━━━━━━━━━━━
+- Physicians can issue electronic prescriptions (e-prescriptions) during telehealth consultations.
+- Controlled substances (Schedule H, H1) CANNOT be prescribed via telehealth — an in-person visit is mandatory.
+- If the physician determines an in-person visit is needed, a referral and priority appointment will be arranged.
+- Lab test orders and imaging orders can be issued via telehealth; you will need to visit the hospital or an affiliated diagnostic center.
+
+6. TECHNICAL ISSUES DURING A CONSULTATION
+━━━━━━━━━━━━━━━━━━━━━━
+If the video connection drops during a consultation:
+- The physician will attempt to reconnect for up to 5 minutes.
+- If reconnection fails, the consultation will switch to a phone call.
+- If the consultation cannot be completed due to technical failure, a full refund or reschedule will be offered at no charge.
+- For persistent technical problems, contact support: telehealth@city-general-hospital.com
+
+7. TELEHEALTH FEES AND INSURANCE
+━━━━━━━━━━━━━━━━━━━━━━
+Consultation Fees:
+- General Medicine (virtual): ₹300–₹500 per session
+- Specialist Consultation (virtual): ₹500–₹1,500 per session (varies by specialist)
+- Mental Health Session: ₹800–₹1,200 per session
+
+Insurance Coverage:
+- Many insurance providers now cover telehealth consultations. Verify with your insurer before booking.
+- Cashless coverage is available for insurance-approved virtual consultations.
+- If not covered, self-pay patients can pay via the Portal (credit/debit card, UPI, net banking).
+
+8. TELEHEALTH FOR MINORS
+━━━━━━━━━━━━━━━━━━━━━━
+- Patients under 18 must have a parent or legal guardian present during the entire telehealth session.
+- The guardian must consent to the consultation and can speak on behalf of the child.
+- Psychiatric consultations for adolescents (13–17) may, with parental consent, allow private discussion with the patient.
+
+9. WHEN TO USE EMERGENCY SERVICES INSTEAD
+━━━━━━━━━━━━━━━━━━━━━━
+DO NOT use telehealth for:
+- Chest pain, difficulty breathing, or suspected heart attack
+- Signs of stroke (sudden numbness, confusion, inability to speak, loss of vision)
+- Severe allergic reaction (anaphylaxis)
+- Loss of consciousness or seizure
+- Active suicidal thoughts or self-harm
+- Severe bleeding or trauma
+
+For emergencies: Call 108 (India emergency services) or go to the nearest Emergency Department immediately.
+
+10. CONTACT FOR TELEHEALTH SUPPORT
+━━━━━━━━━━━━━━━━━━━━━━
+- Telehealth Helpline: +91-20-XXXX-5555
+- Technical Support: telehealth@city-general-hospital.com
+- Booking: www.city-general-hospital.com/portal or MedAssist App
+- Available: Monday to Saturday, 7:00 AM – 9:00 PM
+
+This document is subject to change. Always refer to the latest version on the hospital portal.

@@ -1,0 +1,99 @@
+MEDICATION REFILL POLICY
+City General Hospital — Pharmacy & Prescription Services
+Document Version: 2.0 | Last Reviewed: February 2026
+
+This policy governs the process for requesting, approving, and dispensing prescription medication refills at City General Hospital and affiliated outpatient pharmacies.
+
+1. OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━
+A medication refill is the dispensing of an additional supply of a previously prescribed medication once the current supply is nearly exhausted. Refills are governed by the original prescription, the prescribing physician's instructions, and applicable pharmacy regulations.
+
+2. WHO CAN REQUEST A REFILL?
+━━━━━━━━━━━━━━━━━━━━━━
+- The patient themselves (in person, by phone, or via Patient Portal).
+- A designated caregiver or family member with written patient authorization on file.
+- Automated refill reminders: Patients enrolled in the Auto-Refill Program receive reminders 7 days before their supply runs out.
+
+3. HOW TO REQUEST A REFILL
+━━━━━━━━━━━━━━━━━━━━━━
+Option A — Patient Portal (Recommended):
+1. Log in at www.city-general-hospital.com/portal
+2. Navigate to "My Prescriptions" → Select the medication → Click "Request Refill"
+3. Choose pickup (pharmacy counter) or home delivery.
+4. Receive confirmation within 4–8 business hours.
+
+Option B — Phone:
+- Call the pharmacy: +91-20-XXXX-4444 (Mon–Sat, 8:00 AM – 8:00 PM)
+- Provide your patient ID, medication name, and dosage.
+- Refill will be processed within 24 hours.
+
+Option C — In-Person:
+- Visit the hospital pharmacy (Ground Floor, Block B) during operating hours.
+- Bring your patient ID and previous prescription label.
+
+Option D — Mobile App:
+- Use the MedAssist App → "Pharmacy" section → "Refill Request"
+
+4. REFILL ELIGIBILITY RULES
+━━━━━━━━━━━━━━━━━━━━━━
+A refill request will be processed only when:
+- The prescription has remaining authorized refills (shown on your prescription or Portal).
+- It has been at least 75% of the days-supply since the last fill (early refill protection).
+- The prescription is not expired (most prescriptions are valid for 12 months from the issue date; controlled substances vary).
+- For chronic disease medications (diabetes, hypertension, thyroid), a refill may be granted for up to 90 days supply after a physician review.
+
+Refill requests will be DENIED if:
+- No refills remain on the prescription — a new prescription from your physician is required.
+- The prescription has expired.
+- The medication is a Schedule H or H1 controlled substance requiring a fresh prescription each time.
+- The patient has not had a follow-up consultation within the required review period.
+
+5. CONTROLLED AND HIGH-RISK MEDICATIONS
+━━━━━━━━━━━━━━━━━━━━━━
+Controlled substances (opioids, benzodiazepines, stimulants) and Schedule H1 medications require:
+- A new written prescription from the treating physician at every refill — no automatic refills.
+- Valid ID verification at the time of dispensing.
+- The prescription cannot be transferred to another pharmacy.
+- Early refills are not permitted under any circumstances for Schedule H1 drugs.
+- Quantities are limited to a 30-day supply.
+
+6. REFILL TURNAROUND TIME
+━━━━━━━━━━━━━━━━━━━━━━
+- Standard medications: Ready within 2–4 hours of approval.
+- Specialty medications (biologics, chemotherapy drugs): 24–72 hours (may require insurance pre-authorization).
+- Home delivery: 1–2 business days within the city; 3–5 days for outstation delivery.
+- Request refills at least 3–5 days before your current supply runs out to avoid gaps.
+
+7. AUTO-REFILL PROGRAM
+━━━━━━━━━━━━━━━━━━━━━━
+Eligible patients on chronic medications can enroll in the Auto-Refill Program:
+- Enrolling: Ask at the pharmacy counter, via the Portal, or the app.
+- How it works: Refill is automatically processed 7 days before your supply is estimated to run out.
+- Notification: You will receive an SMS/app notification before each auto-refill is processed.
+- Opt-out: Cancel at any time through the Portal or by calling the pharmacy.
+- Eligible medications: Long-term medications for diabetes, hypertension, thyroid, asthma, cholesterol, and psychiatric conditions (non-controlled).
+
+8. INSURANCE AND COST
+━━━━━━━━━━━━━━━━━━━━━━
+- Most insurance plans cover refills of approved medications — confirm with your insurer.
+- Generic substitution: If a generic equivalent is available and your physician has not specified "Brand Only," the pharmacy may dispense the generic to reduce your cost.
+- To receive the brand-name drug, request "Dispense as Written (DAW)" from your prescribing physician.
+- Patients without insurance can ask for the cash price, which may vary. Generic alternatives are significantly cheaper.
+- Drug assistance programs are available for patients who cannot afford medications — ask the pharmacy staff.
+
+9. MEDICATION SAFETY REMINDERS
+━━━━━━━━━━━━━━━━━━━━━━
+- Never share prescription medications with another person — even with the same condition.
+- Dispose of unused medications safely: Return to the pharmacy for proper disposal. Do not flush medications unless instructed on the label.
+- Check expiry dates before consuming refilled medications.
+- Inform your pharmacist of all medications, supplements, and herbal products you take to check for interactions.
+- Store medications as instructed — some require refrigeration (2–8°C), others must be kept at room temperature away from light and moisture.
+
+10. CONTACT
+━━━━━━━━━━━━━━━━━━━━━━
+- Hospital Pharmacy: +91-20-XXXX-4444
+- Pharmacy Email: pharmacy@city-general-hospital.com
+- Operating Hours: Monday to Saturday 8:00 AM – 8:00 PM | Sunday 9:00 AM – 2:00 PM
+- Home Delivery: delivery@city-general-hospital.com
+
+This policy is subject to change in accordance with regulatory updates. Patients are advised to contact the pharmacy for the most current information.

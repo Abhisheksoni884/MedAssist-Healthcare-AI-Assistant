@@ -1,0 +1,355 @@
+{
+  "info": {
+    "name": "MedAssist — Healthcare AI Assistant",
+    "description": "API collection for the MedAssist RAG-based Healthcare AI Assistant.\n\nWorkflow:\n1. Run POST /ingest to build the knowledge base (required first step).\n2. Use POST /ask for healthcare Q&A or appointment queries.\n3. Use GET /health to check service readiness.\n\nBase URL: http://localhost:8000",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "item": [
+        {
+          "name": "GET /health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/health",
+              "host": ["{{base_url}}"],
+              "path": ["health"]
+            },
+            "description": "Liveness and readiness check. Returns index status, LLM model, and embedding model."
+          },
+          "response": [
+            {
+              "name": "200 OK — Index Ready",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"status\": \"ok\",\n  \"index_ready\": true,\n  \"llm_model\": \"llama-3.3-70b-versatile\",\n  \"embedding_model\": \"sentence-transformers/all-MiniLM-L6-v2\"\n}"
+            },
+            {
+              "name": "200 OK — Index Not Ready",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"status\": \"ok\",\n  \"index_ready\": false,\n  \"llm_model\": \"llama-3.3-70b-versatile\",\n  \"embedding_model\": \"sentence-transformers/all-MiniLM-L6-v2\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ingestion",
+      "item": [
+        {
+          "name": "POST /ingest",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/ingest",
+              "host": ["{{base_url}}"],
+              "path": ["ingest"]
+            },
+            "description": "Load all .txt documents from the docs/ folder, chunk them, embed with HuggingFace, and persist a FAISS index.\n\nThis must be called before POST /ask.\nNote: First run downloads the embedding model (~90 MB). Subsequent runs are fast."
+          },
+          "response": [
+            {
+              "name": "200 OK — Success",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Documents ingested and FAISS index built successfully.\",\n  \"documents_loaded\": 17,\n  \"chunks_created\": 250\n}"
+            },
+            {
+              "name": "404 — No Documents Found",
+              "status": "Not Found",
+              "code": 404,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"detail\": \"No .txt files found in /path/to/docs. Please add healthcare documents to the docs/ folder.\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q&A — Knowledge",
+      "item": [
+        {
+          "name": "Ask — HIV Symptoms",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What are the symptoms of HIV?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            },
+            "description": "Knowledge-type question answered from the HIV.txt document via the RAG pipeline."
+          },
+          "response": [
+            {
+              "name": "200 OK — High Confidence Answer",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"question\": \"What are the symptoms of HIV?\",\n  \"answer\": \"**Answer:**\\nThe symptoms of HIV vary depending on the stage of infection...\\n\\n**Source(s):**\\n* HIV.txt\\n\\n**Disclaimer:**\\nThis information is for general educational purposes only.\",\n  \"sources\": [\"HIV.txt\"],\n  \"confidence\": \"high\",\n  \"type\": \"knowledge\",\n  \"slots\": null\n}"
+            }
+          ]
+        },
+        {
+          "name": "Ask — Cancer Diagnosis",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"How is cancer diagnosed?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Dengue Prevention",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"How can dengue fever be prevented?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — HIPAA Patient Rights",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What are my rights under HIPAA?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Medication Refill Process",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"How do I request a medication refill?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Telehealth Access",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"How do I access telehealth services?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Discharge Instructions",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What should I do after being discharged from the hospital?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Insurance Coverage",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"How do I file a health insurance reimbursement claim?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Out of Scope (Not Found)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What is the stock price of Apple?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            },
+            "description": "Demonstrates the not-found response when the question is outside the knowledge base."
+          },
+          "response": [
+            {
+              "name": "200 OK — Not Found (Low Confidence)",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"question\": \"What is the stock price of Apple?\",\n  \"answer\": \"I could not find this information in the provided documents.\",\n  \"sources\": [],\n  \"confidence\": \"low\",\n  \"type\": \"knowledge\",\n  \"slots\": null\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Q&A — Appointments",
+      "item": [
+        {
+          "name": "Ask — Book Cardiology Appointment",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"I need to book an appointment in cardiology for tomorrow\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            },
+            "description": "Triggers the agentic appointment router — returns available slots for Cardiology."
+          },
+          "response": [
+            {
+              "name": "200 OK — Appointment Slots",
+              "status": "OK",
+              "code": 200,
+              "header": [{"key": "Content-Type", "value": "application/json"}],
+              "body": "{\n  \"question\": \"I need to book an appointment in cardiology for tomorrow\",\n  \"answer\": \"Available slots in Cardiology on 2026-06-04:\\n  • 09:00 AM\\n  • 11:30 AM\\n  • 03:00 PM\\n\\nPlease call the front desk to confirm your appointment.\",\n  \"sources\": [],\n  \"confidence\": \"high\",\n  \"type\": \"appointment\",\n  \"slots\": {\n    \"department\": \"Cardiology\",\n    \"date\": \"2026-06-04\",\n    \"available_slots\": [\"09:00 AM\", \"11:30 AM\", \"03:00 PM\"],\n    \"note\": \"Please call the front desk to confirm your appointment.\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Ask — Schedule Oncology Consultation",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"Can I schedule a consultation in oncology?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — Dermatology Slots Today",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What are the available slots in dermatology today?\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ask — General Clinic Booking",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"I want to book a slot in the general clinic for 2026-06-10\"\n}",
+              "options": {"raw": {"language": "json"}}
+            },
+            "url": {
+              "raw": "{{base_url}}/ask",
+              "host": ["{{base_url}}"],
+              "path": ["ask"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

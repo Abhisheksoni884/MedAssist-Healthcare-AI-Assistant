@@ -1,0 +1,41 @@
+Healthcare AI Assistant — Hackathon Assignment
+Company: Mindbowser, Pune | Effort: 6–8 hrs | Deadline: 3–4 days
+
+What to Build
+A RAG-based healthcare AI assistant that answers questions from a healthcare document knowledge base — not from model memory.
+
+Core Features to Implement
+1. Document Ingestion (POST /ingest)
+Reads docs from /data folder → chunks → embeds → stores in vector DB (FAISS / ChromaDB preferred)
+2. Q&A Endpoint (POST /ask)
+Retrieves relevant chunks → feeds to LLM → returns answer + source citations + confidence level.
+If answer not found → respond: "I could not find this information in the provided documents."
+3. LLM Integration
+Any LLM works. Bonus for local/on-premise: Llama, Mistral, Phi, or Gemma via Ollama
+4. Prompt Engineering
+Prompt must enforce: answer only from context, no guessing, no medical diagnosis, professional tone. Include final prompt in README.
+5. Agentic Router (simple)
+Route questions intelligently:
+
+Appointment-related → mock tool check_available_slots(department, date)
+Knowledge-related → RAG pipeline
+
+6. API Endpoints (FastAPI preferred)
+
+POST /ingest
+POST /ask
+GET /health
+
+7. Docker
+Dockerfile required. docker-compose.yml = bonus points.
+
+Sample Documents to Create (synthetic only)
+Patient discharge instructions, appointment policy, insurance FAQ, HIPAA guidelines, medication refill policy, telehealth guidelines — all inside /data/
+
+
+What the README Must Cover
+LLM used · Embedding model · Vector DB · Prompting strategy · Agent workflow · Limitations & future improvements · Setup/run instructions · Sample curl/Postman requests
+
+Evaluation Focus
+Stage 1 (Code Review)Stage 2 (Live Demo)RAG pipeline qualityRun app live, ingest docsPrompt engineeringAnswer unseen questionsCode structure & loggingExplain source citationsAPI designDiscuss production scalingDocker setupPHI & HIPAA awareness
+
